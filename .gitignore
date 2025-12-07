@@ -1,0 +1,14 @@
+# Node
+node_modules/
+dist/
+.build/
+.npm/
+
+# Electron
+*.exe
+*.dll
+
+# Output
+/out
+/build
+/.cache

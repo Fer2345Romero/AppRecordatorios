@@ -1,0 +1,16 @@
+{
+  "name": "recordatorios-app",
+  "version": "1.0.0",
+  "description": "Aplicación de recordatorios con Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --debug"
+  },
+  "keywords": ["recordatorios", "electron", "calendario"],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^25.0.0"
+  }
+}
